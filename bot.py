@@ -111,3 +111,8 @@ while True:
         print()
     except Exception as error:
         print("Error:", error)
+
+print("Goodbye!")
+print("You can also run this script with the GEMINI_API_KEY environment variable set to your API key.")
+print("Example: GEMINI_API_KEY=your_api_key python bot.py")
+print("Or set the GEMINI_API_KEY in Windows environment variables.")
